@@ -1,86 +1,67 @@
-<!-- 💫 Abdelrhman Ahmed | Dark Portfolio Style GitHub README -->
+<a href="https://abdoahmed666.github.io/my-portfolio/">
+  <img src="https://raw.githubusercontent.com/AbdoAhmed666/AI_Engineer_Universe/main/public/harbour.webp" width="100%" alt="My portfolio as a harbor at night: a lighthouse for the largest client system and one building per project">
+</a>
 
-<!-- HEADER SECTION -->
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=2500&pause=800&color=00E0FF&center=true&vCenter=true&width=750&lines=👋+Hey%2C+I'm+Abdelrhman+Ahmed;AI+Engineer+⚙️+IoT+%7C+Deep+Learning;Building+Intelligent+Systems+for+Real-World+Impact" alt="Typing SVG"/>
-</div>
+# Abdelrhman Ahmed
 
-<p align="center">
-  <img src="panner.png" alt="Abdelrhman Ahmed Banner" width="100%">
-</p>
+**Forward Deployed AI Engineer** · Alexandria, Egypt
 
----
+I build LLM, RAG and machine learning systems inside companies, on their own data, and roll them out with the people who will use them. My clients are in Saudi Arabia and Egypt.
 
-###  About Me
-I’m **Abdelrhman Ahmed Mohamed Ibrahim**, an **AI Engineer** passionate about integrating **Machine Learning** and **IoT** to create real-time intelligent systems 🌍.  
-I build projects that combine **AI models**, **Edge devices**, and **Cloud platforms** to make technology smarter and more human.
+### 👉 [See my portfolio](https://abdoahmed666.github.io/my-portfolio/)
 
-📍 Alexandria, Egypt  
-📧 **abdoibrahim122000@gmail.com**  
-🔗 [LinkedIn](https://www.linkedin.com/in/abdelrhmanahmed-ai) • [GitHub](https://github.com/AbdoAhmed666)
+Client systems and projects with their numbers and screens, a 3D harbor with one building per project, and a box that answers your questions about my work in English or Arabic.
 
----
+**2** paying clients · **1,500+** automated tests behind their systems · **240+** people trained in applied AI
 
-### 🚀 Featured Projects
+[Portfolio](https://abdoahmed666.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/abdelrhmanahmed-ai) · [Email](mailto:abdoibrahim122000@gmail.com)
 
-| 💡 Project | 📄 Description | 🧰 Tech |
-|-------------|----------------|----------|
-| 🤖 [Smart Armband using EMG & ML](https://github.com/AbdoAhmed666/Smart-Armband) | Predicts hand gestures using EMG signals and controls smart devices in real-time | Python, TensorFlow, Firebase |
-| 🏥 [Nursing Robot with AI Chatbot](https://github.com/AbdoAhmed666/Nursing-Robot) | AI-powered assistant robot for healthcare environments | NLP, Speech Recognition, Deep Learning |
-| 🎵 [AI Music Popularity Predictor](https://github.com/AbdoAhmed666/Music-AI) | Predicts song popularity using audio features and ML models | Python, Librosa, Flask |
-| 🧬 [AML Cell Image Classifier](https://github.com/AbdoAhmed666/AML-CNN) | Classifies leukemia cell images using CNNs | Keras, OpenCV |
+## Client work
 
----
+### AI Sales Assistant
 
-### 🧩 Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,arduino,firebase,flask,streamlit,mysql,git,github,linux,vscode&perline=7" />
-</p>
+*Healthcare marketing company, Saudi Arabia · since November 2026 · private system*
 
----
+Drafts replies to customers from the company's own files and a ~1,000-page catalog. A person reads every draft and decides.
 
-### 📊 GitHub Stats
+- ~1,400 automated tests and a 30-question evaluation set
+- Cost capped at 10 to 13 US cents per drafted reply
+- Rolled out in 3 stages, with go-live only on the client's written approval
 
-<div align="center">
+### [Shop Assistant](https://github.com/AbdoAhmed666/car-bot)
 
-<img src="https://github-readme-stats.vercel.app/api?username=AbdoAhmed666&show_icons=true&theme=radical&count_private=true&include_all_commits=true&cache_seconds=3600" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdoAhmed666&layout=compact&theme=radical&hide_progress=false&cache_seconds=3600" height="170"/>
+*Wholesale auto-parts distributor, Egypt · since September 2026 · public case study, private code*
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdoAhmed666&theme=radical" width="100%"/>
+A Telegram assistant that tells the owner, in Egyptian Arabic, what is in stock, what to reorder and which traders are worth the credit.
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdoAhmed666&theme=radical&cache_seconds=3600" height="170"/>
-
-</div>
-
----
-
-### ⚙️ Tools & Platforms
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=githubactions,vercel,linux,arduino,raspberrypi,aws,gcp,docker,nginx&perline=6" />
-</p>
-
----
-
-### 🌐 Connect with Me
-<p align="center">
-  <a href="https://linkedin.com/in/abdelrhmanahmed-ai"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:abdoibrahim122000@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/AbdoAhmed666"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
----
-
-### ⚡ Fun Fact
-> “The future belongs to those who can merge **intelligence with innovation** — bridging humans and machines.”
-
----
+- Syncs a SQL Server 2008 database every 30 minutes, read-only, with hosting at 0 EGP a month
+- Tested demand forecasts on 68 weeks of sales across ~1,100 items. A 13-week average beat the first ML model, so the average is what went live.
+- 160 automated tests
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AbdoAhmed666/AbdoAhmed666/output/github-contribution-grid-snake.svg" alt="snake animation" />
+  <a href="https://github.com/AbdoAhmed666/car-bot"><img src="https://raw.githubusercontent.com/AbdoAhmed666/car-bot/main/docs/screenshots/weekly.png" width="30%" align="top" alt="Weekly report on Telegram, opening with three actions"></a>
+  <a href="https://github.com/AbdoAhmed666/car-bot"><img src="https://raw.githubusercontent.com/AbdoAhmed666/car-bot/main/docs/screenshots/customer.png" width="30%" align="top" alt="A trader's card: verdict, reasons and history"></a>
+  <a href="https://github.com/AbdoAhmed666/car-bot"><img src="https://raw.githubusercontent.com/AbdoAhmed666/car-bot/main/docs/screenshots/item.png" width="30%" align="top" alt="An item's card, and the list of risky traders"></a>
 </p>
+<p align="center"><sub>Screens from the built-in demo shop, with made-up numbers.</sub></p>
+
+## Projects
+
+- **[AI Interview Agent](https://github.com/AbdoAhmed666/AI-Interview-Agent)**: reads a CV, runs a five-question interview whose difficulty follows each answer, then writes a PDF report. FastAPI, Next.js, PostgreSQL and FAISS, with 138 automated tests.
+- **[AI Internal Knowledge Assistant](https://github.com/AbdoAhmed666/electro-pi-ai-internal-knowledge-assistant)**: RAG and tool calling, built as a technical assessment. INT8 quantization cut the model from 293 MB to 120 MB, and the benchmark also shows where it ran slower.
+- **[AI Engineer Universe](https://github.com/AbdoAhmed666/AI_Engineer_Universe)**: the source of my portfolio. Next.js and Three.js, with an English and Arabic search that runs in the browser without a language model.
+- **[Leap Smart Control System](https://github.com/Leap-Smart-Solutions/Leap-Smart-Control-System)**: smart-home graduation project, including control by hand gestures from a wearable sensor. I led a team of five.
+
+## Tools
+
+**AI:** LLM agents, RAG, FAISS, BM25, LLM evaluation, quantization, PyTorch, TensorFlow, scikit-learn
+
+**Engineering:** Python, FastAPI, Flask, TypeScript, Next.js, PostgreSQL, SQL Server, Docker, AWS, Azure, GitHub Actions
+
+## Teaching and certificates
+
+I mentor in Udacity's AI and machine learning programs (via eTeam / Accenture), coach at the Digital Egypt Pioneers Initiative (DEPI), and lead AI adoption at Skill Dynamic. AWS Certified AI Practitioner, 2026.
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00c8,100:00e0ff&height=120&section=footer"/>
-</div>
+Open to forward deployed and AI engineering roles, and to freelance client work. **[Email me](mailto:abdoibrahim122000@gmail.com)** or **[message me on LinkedIn](https://www.linkedin.com/in/abdelrhmanahmed-ai)**.
