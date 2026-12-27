@@ -12,7 +12,7 @@ I build LLM, RAG and machine learning systems inside companies, on their own dat
 
 Client systems and projects with their numbers and screens, a 3D harbor with one building per project, and a box that answers your questions about my work in English or Arabic.
 
-**2** paying clients · **1,500+** automated tests behind their systems · **240+** people trained in applied AI
+**2** paying clients · **1,500+** automated tests behind their systems · **350+** people trained in applied AI
 
 [Portfolio](https://abdoahmed666.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/abdelrhmanahmed-ai) · [Email](mailto:abdoibrahim122000@gmail.com)
 
@@ -50,7 +50,7 @@ A Telegram assistant that tells the owner, in Egyptian Arabic, what is in stock,
 - **[AI Interview Agent](https://github.com/AbdoAhmed666/AI-Interview-Agent)**: reads a CV, runs a five-question interview whose difficulty follows each answer, then writes a PDF report. FastAPI, Next.js, PostgreSQL and FAISS, with 138 automated tests.
 - **[AI Internal Knowledge Assistant](https://github.com/AbdoAhmed666/electro-pi-ai-internal-knowledge-assistant)**: RAG and tool calling, built as a technical assessment. INT8 quantization cut the model from 293 MB to 120 MB, and the benchmark also shows where it ran slower.
 - **[AI Engineer Universe](https://github.com/AbdoAhmed666/AI_Engineer_Universe)**: the source of my portfolio. Next.js and Three.js, with an English and Arabic search that runs in the browser without a language model.
-- **[Leap Smart Control System](https://github.com/Leap-Smart-Solutions/Leap-Smart-Control-System)**: smart-home graduation project, including control by hand gestures from a wearable sensor. I led a team of five.
+- **[Gesture Smart Home](https://github.com/AbdoAhmed666/hand_gesture_project)**: graduation project. A ring reads hand gestures and controls the home, and its model reached 95 to 98% validation accuracy. I led a team of eight. The full system is in the [team repository](https://github.com/Leap-Smart-Solutions/Leap-Smart-Control-System).
 
 ## Tools
 
@@ -60,7 +60,7 @@ A Telegram assistant that tells the owner, in Egyptian Arabic, what is in stock,
 
 ## Teaching and certificates
 
-I mentor in Udacity's AI and machine learning programs (via eTeam / Accenture), coach at the Digital Egypt Pioneers Initiative (DEPI), and lead AI adoption at Skill Dynamic. AWS Certified AI Practitioner, 2026.
+I mentor in Udacity's AI and machine learning programs (via eTeam / Accenture), coach at the Digital Egypt Pioneers Initiative (DEPI), and lead AI adoption at SkillsDynamix. AWS Certified AI Practitioner, 2026.
 
 ---
 
